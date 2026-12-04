@@ -7,10 +7,10 @@
   "package_name": "discord",
   "install_type": "deb",
   "current_release": {
-    "version": "1.0.171",
-    "download_url": "https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.171/Discord.deb",
-    "checksum": "d9a091f1b3afbdf18ee341b52b75fbb62db21f1e18a6a87ad68da54fd6ec4a10",
-    "size": 4621994
+    "version": "1.0.172",
+    "download_url": "https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/Discord.deb",
+    "checksum": "a46c23b7a1710bdbdc0afb4f9529835459e3daaf24cdc77a695502c0e45511eb",
+    "size": 4594658
   },
-  "last_checked_at": "2026-12-03T22:42:38.809820393Z"
+  "last_checked_at": "2026-12-04T11:56:56.992947437Z"
 }
