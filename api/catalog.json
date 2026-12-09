@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T08:56:07.052327103Z",
+  "last_updated": "2026-12-09T08:24:56.760770059Z",
   "apps": {
     "chrome": {
       "id": "chrome",
@@ -10,12 +10,12 @@
       "package_name": "google-chrome-stable",
       "install_type": "deb",
       "current_release": {
-        "version": "158.0.8127.107-1",
+        "version": "159.0.8154.58-1",
         "download_url": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb",
-        "checksum": "fad824640cf22c30d0107952e4fa725da307e249e3401ffce67106e9229d6c78",
-        "size": 152350628
+        "checksum": "5ab9d93f3a84a2b1d9b5f40ef0561a5f67a242c073988054654f97ba2fa98e9a",
+        "size": 151925020
       },
-      "last_checked_at": "2026-12-08T08:56:06.821127466Z"
+      "last_checked_at": "2026-12-09T08:24:56.45792243Z"
     },
     "discord": {
       "id": "discord",
@@ -31,7 +31,7 @@
         "checksum": "a46c23b7a1710bdbdc0afb4f9529835459e3daaf24cdc77a695502c0e45511eb",
         "size": 4594658
       },
-      "last_checked_at": "2026-12-08T08:56:02.160606585Z"
+      "last_checked_at": "2026-12-09T08:24:52.377819881Z"
     },
     "heroic": {
       "id": "heroic",
@@ -47,7 +47,7 @@
         "checksum": "46aa36778f16d98a86823fc42fcb7ef47efab346ff19380165201aa373ebf70a",
         "size": 127567920
       },
-      "last_checked_at": "2026-12-08T08:56:01.3732332Z"
+      "last_checked_at": "2026-12-09T08:24:51.164465877Z"
     },
     "obs": {
       "id": "obs",
@@ -63,7 +63,7 @@
         "checksum": "5056f517efafcf720047fb3848e5c04398ddbd9caea548f5e2024ed32c97689a",
         "size": 159285850
       },
-      "last_checked_at": "2026-12-08T08:56:07.051908213Z"
+      "last_checked_at": "2026-12-09T08:24:56.760463232Z"
     },
     "rustdesk": {
       "id": "rustdesk",
@@ -74,12 +74,12 @@
       "package_name": "rustdesk",
       "install_type": "deb",
       "current_release": {
-        "version": "1.5.4",
-        "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.deb",
-        "checksum": "a211bbc1bc90c613fc337d3d93030f0e922a37bb6c53126f3a36a3c678f0a696",
-        "size": 25693692
+        "version": "1.5.5",
+        "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.deb",
+        "checksum": "351ad84e10042e061170287ef5332c9fd8d2c8a41596441ea1fefbc452f4f26f",
+        "size": 25697372
       },
-      "last_checked_at": "2026-12-08T08:56:01.682840995Z"
+      "last_checked_at": "2026-12-09T08:24:52.008648197Z"
     },
     "vscode": {
       "id": "vscode",
@@ -90,12 +90,12 @@
       "package_name": "code",
       "install_type": "deb",
       "current_release": {
-        "version": "1.149.0-1796167719",
-        "download_url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code_1.149.0-1796167719_amd64.deb",
-        "checksum": "8a0c1d93050d34d35efee5814ac69b55f14ff175f5f05ebfde448850b0f3ad72",
-        "size": 287782630
+        "version": "1.149.1-1796404682",
+        "download_url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code_1.149.1-1796404682_amd64.deb",
+        "checksum": "d43592ebced22c4e3b898cdc9afcb9bb834d9c8ce234b832590882ebc8261a9c",
+        "size": 288922970
       },
-      "last_checked_at": "2026-12-08T08:56:06.064943387Z"
+      "last_checked_at": "2026-12-09T08:24:55.430359218Z"
     }
   }
 }

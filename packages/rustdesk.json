@@ -7,10 +7,10 @@
   "package_name": "rustdesk",
   "install_type": "deb",
   "current_release": {
-    "version": "1.5.4",
-    "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.deb",
-    "checksum": "a211bbc1bc90c613fc337d3d93030f0e922a37bb6c53126f3a36a3c678f0a696",
-    "size": 25693692
+    "version": "1.5.5",
+    "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.deb",
+    "checksum": "351ad84e10042e061170287ef5332c9fd8d2c8a41596441ea1fefbc452f4f26f",
+    "size": 25697372
   },
-  "last_checked_at": "2026-12-08T08:56:01.682840995Z"
+  "last_checked_at": "2026-12-09T08:24:52.008648197Z"
 }
