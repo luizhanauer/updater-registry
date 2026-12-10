@@ -7,10 +7,10 @@
   "package_name": "code",
   "install_type": "deb",
   "current_release": {
-    "version": "1.149.1-1796404682",
-    "download_url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code_1.149.1-1796404682_amd64.deb",
-    "checksum": "d43592ebced22c4e3b898cdc9afcb9bb834d9c8ce234b832590882ebc8261a9c",
-    "size": 288922970
+    "version": "1.150.0-1796795979",
+    "download_url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796795979_amd64.deb",
+    "checksum": "62f0f3444fd6da00b5cbb5112e35c32d974913be7d19aa9c3b42eafc20dd706e",
+    "size": 261846202
   },
-  "last_checked_at": "2026-12-09T08:24:55.430359218Z"
+  "last_checked_at": "2026-12-10T11:56:35.902063448Z"
 }

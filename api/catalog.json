@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T08:24:56.760770059Z",
+  "last_updated": "2026-12-10T11:56:36.970720394Z",
   "apps": {
     "chrome": {
       "id": "chrome",
@@ -15,7 +15,7 @@
         "checksum": "5ab9d93f3a84a2b1d9b5f40ef0561a5f67a242c073988054654f97ba2fa98e9a",
         "size": 151925020
       },
-      "last_checked_at": "2026-12-09T08:24:56.45792243Z"
+      "last_checked_at": "2026-12-10T11:56:36.699484973Z"
     },
     "discord": {
       "id": "discord",
@@ -26,12 +26,12 @@
       "package_name": "discord",
       "install_type": "deb",
       "current_release": {
-        "version": "1.0.172",
-        "download_url": "https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/Discord.deb",
-        "checksum": "a46c23b7a1710bdbdc0afb4f9529835459e3daaf24cdc77a695502c0e45511eb",
-        "size": 4594658
+        "version": "1.0.173",
+        "download_url": "https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.173/Discord.deb",
+        "checksum": "719f5e39bcf7bc1d9de37b1556bf717410c0f7ab340b02d51eebfedc73506c62",
+        "size": 4591502
       },
-      "last_checked_at": "2026-12-09T08:24:52.377819881Z"
+      "last_checked_at": "2026-12-10T11:56:30.821507879Z"
     },
     "heroic": {
       "id": "heroic",
@@ -47,7 +47,7 @@
         "checksum": "46aa36778f16d98a86823fc42fcb7ef47efab346ff19380165201aa373ebf70a",
         "size": 127567920
       },
-      "last_checked_at": "2026-12-09T08:24:51.164465877Z"
+      "last_checked_at": "2026-12-10T11:56:29.987649611Z"
     },
     "obs": {
       "id": "obs",
@@ -63,7 +63,7 @@
         "checksum": "5056f517efafcf720047fb3848e5c04398ddbd9caea548f5e2024ed32c97689a",
         "size": 159285850
       },
-      "last_checked_at": "2026-12-09T08:24:56.760463232Z"
+      "last_checked_at": "2026-12-10T11:56:36.97037194Z"
     },
     "rustdesk": {
       "id": "rustdesk",
@@ -79,7 +79,7 @@
         "checksum": "351ad84e10042e061170287ef5332c9fd8d2c8a41596441ea1fefbc452f4f26f",
         "size": 25697372
       },
-      "last_checked_at": "2026-12-09T08:24:52.008648197Z"
+      "last_checked_at": "2026-12-10T11:56:30.264976413Z"
     },
     "vscode": {
       "id": "vscode",
@@ -90,12 +90,12 @@
       "package_name": "code",
       "install_type": "deb",
       "current_release": {
-        "version": "1.149.1-1796404682",
-        "download_url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code_1.149.1-1796404682_amd64.deb",
-        "checksum": "d43592ebced22c4e3b898cdc9afcb9bb834d9c8ce234b832590882ebc8261a9c",
-        "size": 288922970
+        "version": "1.150.0-1796795979",
+        "download_url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code_1.150.0-1796795979_amd64.deb",
+        "checksum": "62f0f3444fd6da00b5cbb5112e35c32d974913be7d19aa9c3b42eafc20dd706e",
+        "size": 261846202
       },
-      "last_checked_at": "2026-12-09T08:24:55.430359218Z"
+      "last_checked_at": "2026-12-10T11:56:35.902063448Z"
     }
   }
 }
