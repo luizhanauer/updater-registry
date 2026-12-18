@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T03:49:25.033321425Z",
+  "last_updated": "2026-12-18T03:03:09.4954123Z",
   "apps": {
     "chrome": {
       "id": "chrome",
@@ -10,12 +10,12 @@
       "package_name": "google-chrome-stable",
       "install_type": "deb",
       "current_release": {
-        "version": "159.0.8154.107-1",
+        "version": "159.0.8154.112-1",
         "download_url": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb",
-        "checksum": "eba0cc859cf5a41516fc74caffcfda5630da3a44cb89742500fd172424685fb2",
-        "size": 151215876
+        "checksum": "41145cd1d7b45a1e6138cb5dd57af3ceadd500693c011638c9befc8be8cede84",
+        "size": 151773312
       },
-      "last_checked_at": "2026-12-17T03:49:24.781268504Z"
+      "last_checked_at": "2026-12-18T03:03:09.308507986Z"
     },
     "discord": {
       "id": "discord",
@@ -31,7 +31,7 @@
         "checksum": "7c9215f74ac08f015a206b467b28b9f34fc41900746806a3638ab2ace51d58e1",
         "size": 4645054
       },
-      "last_checked_at": "2026-12-17T03:49:21.54924284Z"
+      "last_checked_at": "2026-12-18T03:03:04.978693804Z"
     },
     "heroic": {
       "id": "heroic",
@@ -47,7 +47,7 @@
         "checksum": "46aa36778f16d98a86823fc42fcb7ef47efab346ff19380165201aa373ebf70a",
         "size": 127567920
       },
-      "last_checked_at": "2026-12-17T03:49:20.711264949Z"
+      "last_checked_at": "2026-12-18T03:03:04.390951662Z"
     },
     "obs": {
       "id": "obs",
@@ -63,7 +63,7 @@
         "checksum": "5056f517efafcf720047fb3848e5c04398ddbd9caea548f5e2024ed32c97689a",
         "size": 159285850
       },
-      "last_checked_at": "2026-12-17T03:49:25.032732958Z"
+      "last_checked_at": "2026-12-18T03:03:09.494681148Z"
     },
     "rustdesk": {
       "id": "rustdesk",
@@ -79,7 +79,7 @@
         "checksum": "351ad84e10042e061170287ef5332c9fd8d2c8a41596441ea1fefbc452f4f26f",
         "size": 25697372
       },
-      "last_checked_at": "2026-12-17T03:49:21.021454281Z"
+      "last_checked_at": "2026-12-18T03:03:04.607197669Z"
     },
     "vscode": {
       "id": "vscode",
@@ -95,7 +95,7 @@
         "checksum": "052130651145c4e2d1fb95b56af56712cdba64059d3fba89025f3feb8b08cfd4",
         "size": 263091182
       },
-      "last_checked_at": "2026-12-17T03:49:23.691705366Z"
+      "last_checked_at": "2026-12-18T03:03:07.812901117Z"
     }
   }
 }

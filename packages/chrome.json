@@ -7,10 +7,10 @@
   "package_name": "google-chrome-stable",
   "install_type": "deb",
   "current_release": {
-    "version": "159.0.8154.107-1",
+    "version": "159.0.8154.112-1",
     "download_url": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb",
-    "checksum": "eba0cc859cf5a41516fc74caffcfda5630da3a44cb89742500fd172424685fb2",
-    "size": 151215876
+    "checksum": "41145cd1d7b45a1e6138cb5dd57af3ceadd500693c011638c9befc8be8cede84",
+    "size": 151773312
   },
-  "last_checked_at": "2026-12-17T03:49:24.781268504Z"
+  "last_checked_at": "2026-12-18T03:03:09.308507986Z"
 }
