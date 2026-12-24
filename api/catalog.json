@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T03:56:19.904624525Z",
+  "last_updated": "2026-12-24T03:59:31.291805655Z",
   "apps": {
     "chrome": {
       "id": "chrome",
@@ -15,7 +15,7 @@
         "checksum": "41145cd1d7b45a1e6138cb5dd57af3ceadd500693c011638c9befc8be8cede84",
         "size": 151773312
       },
-      "last_checked_at": "2026-12-23T03:56:19.704371121Z"
+      "last_checked_at": "2026-12-24T03:59:31.091070582Z"
     },
     "discord": {
       "id": "discord",
@@ -26,12 +26,12 @@
       "package_name": "discord",
       "install_type": "deb",
       "current_release": {
-        "version": "1.0.176",
-        "download_url": "https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.176/Discord.deb",
-        "checksum": "732a5141ef8f2f05aeff5e9809c4ddfd6b4ca9b137bcb92369ac86247e6fce42",
-        "size": 4646178
+        "version": "1.0.177",
+        "download_url": "https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.177/Discord.deb",
+        "checksum": "fa63dab2d34a6c45060930816adb97d32d224f6d02c0e3900231fa6352b60e71",
+        "size": 4646180
       },
-      "last_checked_at": "2026-12-23T03:56:12.876599262Z"
+      "last_checked_at": "2026-12-24T03:59:27.567124408Z"
     },
     "heroic": {
       "id": "heroic",
@@ -47,7 +47,7 @@
         "checksum": "46aa36778f16d98a86823fc42fcb7ef47efab346ff19380165201aa373ebf70a",
         "size": 127567920
       },
-      "last_checked_at": "2026-12-23T03:56:12.290404661Z"
+      "last_checked_at": "2026-12-24T03:59:26.692969295Z"
     },
     "obs": {
       "id": "obs",
@@ -63,7 +63,7 @@
         "checksum": "5056f517efafcf720047fb3848e5c04398ddbd9caea548f5e2024ed32c97689a",
         "size": 159285850
       },
-      "last_checked_at": "2026-12-23T03:56:19.904124216Z"
+      "last_checked_at": "2026-12-24T03:59:31.291051314Z"
     },
     "rustdesk": {
       "id": "rustdesk",
@@ -79,7 +79,7 @@
         "checksum": "351ad84e10042e061170287ef5332c9fd8d2c8a41596441ea1fefbc452f4f26f",
         "size": 25697372
       },
-      "last_checked_at": "2026-12-23T03:56:12.504575198Z"
+      "last_checked_at": "2026-12-24T03:59:26.919880693Z"
     },
     "vscode": {
       "id": "vscode",
@@ -95,7 +95,7 @@
         "checksum": "a640c30d7111d6d0bddf9e8aa3ebec9a9a541a43d2299453eb75ad77123f7d93",
         "size": 263101974
       },
-      "last_checked_at": "2026-12-23T03:56:18.854796313Z"
+      "last_checked_at": "2026-12-24T03:59:29.459926853Z"
     }
   }
 }
