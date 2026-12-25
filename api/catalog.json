@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T03:59:31.291805655Z",
+  "last_updated": "2026-12-25T03:46:11.318013061Z",
   "apps": {
     "chrome": {
       "id": "chrome",
@@ -15,7 +15,7 @@
         "checksum": "41145cd1d7b45a1e6138cb5dd57af3ceadd500693c011638c9befc8be8cede84",
         "size": 151773312
       },
-      "last_checked_at": "2026-12-24T03:59:31.091070582Z"
+      "last_checked_at": "2026-12-25T03:46:11.006524542Z"
     },
     "discord": {
       "id": "discord",
@@ -31,7 +31,7 @@
         "checksum": "fa63dab2d34a6c45060930816adb97d32d224f6d02c0e3900231fa6352b60e71",
         "size": 4646180
       },
-      "last_checked_at": "2026-12-24T03:59:27.567124408Z"
+      "last_checked_at": "2026-12-25T03:46:08.174460025Z"
     },
     "heroic": {
       "id": "heroic",
@@ -47,7 +47,7 @@
         "checksum": "46aa36778f16d98a86823fc42fcb7ef47efab346ff19380165201aa373ebf70a",
         "size": 127567920
       },
-      "last_checked_at": "2026-12-24T03:59:26.692969295Z"
+      "last_checked_at": "2026-12-25T03:46:06.556466003Z"
     },
     "obs": {
       "id": "obs",
@@ -63,7 +63,7 @@
         "checksum": "5056f517efafcf720047fb3848e5c04398ddbd9caea548f5e2024ed32c97689a",
         "size": 159285850
       },
-      "last_checked_at": "2026-12-24T03:59:31.291051314Z"
+      "last_checked_at": "2026-12-25T03:46:11.316580069Z"
     },
     "rustdesk": {
       "id": "rustdesk",
@@ -79,7 +79,7 @@
         "checksum": "351ad84e10042e061170287ef5332c9fd8d2c8a41596441ea1fefbc452f4f26f",
         "size": 25697372
       },
-      "last_checked_at": "2026-12-24T03:59:26.919880693Z"
+      "last_checked_at": "2026-12-25T03:46:06.775819276Z"
     },
     "vscode": {
       "id": "vscode",
@@ -95,7 +95,7 @@
         "checksum": "a640c30d7111d6d0bddf9e8aa3ebec9a9a541a43d2299453eb75ad77123f7d93",
         "size": 263101974
       },
-      "last_checked_at": "2026-12-24T03:59:29.459926853Z"
+      "last_checked_at": "2026-12-25T03:46:09.42825898Z"
     }
   }
 }
