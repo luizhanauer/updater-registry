@@ -7,10 +7,10 @@
   "package_name": "obs-studio",
   "install_type": "deb",
   "current_release": {
-    "version": "33.0.3",
-    "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb",
-    "checksum": "5056f517efafcf720047fb3848e5c04398ddbd9caea548f5e2024ed32c97689a",
-    "size": 159285850
+    "version": "33.1.0",
+    "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Ubuntu-26.04-x86_64.deb",
+    "checksum": "39f6de18a2729d8b38f4a61ca764091aadeb482b75d23c8b7922bc949e6f7b7a",
+    "size": 159574206
   },
-  "last_checked_at": "2026-12-29T05:12:39.911738678Z"
+  "last_checked_at": "2026-12-30T04:00:51.562670924Z"
 }
